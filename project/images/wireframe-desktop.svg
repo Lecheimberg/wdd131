@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, sans-serif" font-size="12" fill="none" stroke="#555" stroke-width="1.5">
+  <rect x="1" y="1" width="798" height="558" fill="#fff"/>
+  <!-- Header -->
+  <rect x="10" y="10" width="780" height="50"/>
+  <circle cx="38" cy="35" r="15"/>
+  <text x="62" y="40" fill="#333" stroke="none" font-size="15">Neural Path</text>
+  <text x="480" y="40" fill="#333" stroke="none">Home</text>
+  <text x="535" y="40" fill="#333" stroke="none">Lessons</text>
+  <text x="605" y="40" fill="#333" stroke="none">Glossary</text>
+  <text x="680" y="40" fill="#333" stroke="none">Sign Up</text>
+  <!-- Hero -->
+  <rect x="10" y="70" width="780" height="200"/>
+  <line x1="10" y1="70" x2="790" y2="270" stroke="#bbb"/>
+  <line x1="790" y1="70" x2="10" y2="270" stroke="#bbb"/>
+  <rect x="40" y="110" width="280" height="110" fill="#fff"/>
+  <text x="180" y="145" fill="#333" stroke="none" text-anchor="middle" font-size="18">Learn AI, step by step</text>
+  <line x1="70" y1="165" x2="290" y2="165"/>
+  <rect x="120" y="182" width="120" height="26" rx="4"/>
+  <text x="180" y="199" fill="#333" stroke="none" text-anchor="middle">Start Learning</text>
+  <!-- Level cards -->
+  <rect x="10" y="280" width="250" height="110"/>
+  <text x="135" y="308" fill="#333" stroke="none" text-anchor="middle" font-size="14">Basics</text>
+  <line x1="35" y1="330" x2="235" y2="330"/><line x1="35" y1="348" x2="205" y2="348"/><line x1="35" y1="366" x2="225" y2="366"/>
+  <rect x="275" y="280" width="250" height="110"/>
+  <text x="400" y="308" fill="#333" stroke="none" text-anchor="middle" font-size="14">Intermediate</text>
+  <line x1="300" y1="330" x2="500" y2="330"/><line x1="300" y1="348" x2="470" y2="348"/><line x1="300" y1="366" x2="490" y2="366"/>
+  <rect x="540" y="280" width="250" height="110"/>
+  <text x="665" y="308" fill="#333" stroke="none" text-anchor="middle" font-size="14">Advanced (How LLMs Work)</text>
+  <line x1="565" y1="330" x2="765" y2="330"/><line x1="565" y1="348" x2="735" y2="348"/><line x1="565" y1="366" x2="755" y2="366"/>
+  <!-- About + Sign-up -->
+  <rect x="10" y="400" width="385" height="90"/>
+  <text x="202" y="425" fill="#333" stroke="none" text-anchor="middle" font-size="14">About the Course</text>
+  <line x1="35" y1="445" x2="370" y2="445"/><line x1="35" y1="463" x2="330" y2="463"/>
+  <rect x="405" y="400" width="385" height="90"/>
+  <text x="597" y="422" fill="#333" stroke="none" text-anchor="middle" font-size="14">Get New Lessons</text>
+  <rect x="425" y="435" width="140" height="24"/>
+  <text x="433" y="451" fill="#888" stroke="none">Name</text>
+  <rect x="575" y="435" width="140" height="24"/>
+  <text x="583" y="451" fill="#888" stroke="none">Email</text>
+  <rect x="725" y="435" width="50" height="24" rx="4"/>
+  <text x="750" y="451" fill="#333" stroke="none" text-anchor="middle">Go</text>
+  <!-- Footer -->
+  <rect x="10" y="500" width="780" height="50"/>
+  <text x="400" y="521" fill="#333" stroke="none" text-anchor="middle">Footer: copyright · name · location</text>
+  <text x="400" y="539" fill="#333" stroke="none" text-anchor="middle">Last modified date</text>
+</svg>
