@@ -108,6 +108,11 @@ textarea:focus {
 /* Fieldsets */
 fieldset {
   border: none;
+  margin-top: 1.25rem;
+}
+
+legend.field-label {
+  margin-top: 0;
 }
 
 /* Star rating */
