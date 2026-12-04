@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Neural Path</title>
+  <meta name="description" content="Sign up for Neural Path to be notified by email when new AI lessons are published, and tell us your experience level and interests.">
+  <meta name="author" content="Lucas Perez Echeimberg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/signup.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
+    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html" class="active" aria-current="page">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <h1>Sign Up for New Lessons</h1>
+      <p>Get an email when a new lesson is published. Fields marked with <span class="req">*</span> are required.</p>
+    </div>
+
+    <form class="signup-form card" action="thanks.html" method="get">
+      <label for="fullname">Full Name <span class="req" aria-hidden="true">*</span></label>
+      <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+
+      <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+
+      <label for="level">Where would you like to start? <span class="req" aria-hidden="true">*</span></label>
+      <select id="level" name="level" required>
+        <option value="" disabled selected>Select a Level ...</option>
+      </select>
+
+      <fieldset>
+        <legend>Topics you are most interested in <em>(check all that apply)</em></legend>
+        <div class="choice">
+          <input type="checkbox" id="topic-basics" name="topics" value="AI basics">
+          <label for="topic-basics">AI basics</label>
+        </div>
+        <div class="choice">
+          <input type="checkbox" id="topic-networks" name="topics" value="Neural networks">
+          <label for="topic-networks">Neural networks</label>
+        </div>
+        <div class="choice">
+          <input type="checkbox" id="topic-llms" name="topics" value="Large language models">
+          <label for="topic-llms">Large language models</label>
+        </div>
+        <div class="choice">
+          <input type="checkbox" id="topic-ethics" name="topics" value="AI ethics">
+          <label for="topic-ethics">AI ethics</label>
+        </div>
+      </fieldset>
+
+      <label for="goal">What do you hope to learn? <span class="optional">(optional)</span></label>
+      <textarea id="goal" name="goal" rows="4"></textarea>
+
+      <input type="submit" class="button" value="Sign Me Up">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Neural Path</title>
+  <meta name="description" content="Confirmation page for signing up to Neural Path AI lesson updates.">
+  <meta name="author" content="Lucas Perez Echeimberg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/thanks.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
+    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1 id="thanks-title">Thank you for signing up!</h1>
+      <p id="thanks-message">You will receive an email when new lessons are published.</p>
+      <p id="signup-count"></p>
+      <p><a href="lessons.html" class="button">Go to the Lessons</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

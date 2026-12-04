@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn AI Step by Step | Neural Path</title>
+  <meta name="description" content="Neural Path is a free, beginner-friendly course that teaches artificial intelligence step by step, from the basics to how large language models like ChatGPT work.">
+  <meta name="author" content="Lucas Perez Echeimberg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
+    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <picture>
+        <source srcset="images/hero-large.webp" media="(min-width: 640px)">
+        <img src="images/hero-small.webp" alt="Glowing blue network of connected points and lines on a dark background" width="640" height="400" fetchpriority="high">
+      </picture>
+      <div class="hero-text">
+        <h1>Learn AI, step by step</h1>
+        <p>A free course that takes you from &ldquo;What is AI?&rdquo; to how today's large language models actually work.</p>
+        <a href="lessons.html" class="button">Start Learning</a>
+      </div>
+    </div>
+
+    <p id="welcome" class="welcome" aria-live="polite"></p>
+
+    <section>
+      <h2>Choose Your Level</h2>
+      <div class="grid">
+        <article class="card level-card">
+          <img src="images/basics.svg" alt="" width="96" height="96" loading="lazy">
+          <h3>Basics</h3>
+          <p>What AI is, how machines learn from data, and the main types of machine learning. No math or coding needed.</p>
+          <a href="lessons.html?level=basics" class="button">Basics Lessons</a>
+        </article>
+        <article class="card level-card">
+          <img src="images/intermediate.svg" alt="" width="96" height="96" loading="lazy">
+          <h3>Intermediate</h3>
+          <p>How neural networks are built from neurons, layers and weights, and how they improve during training.</p>
+          <a href="lessons.html?level=intermediate" class="button">Intermediate Lessons</a>
+        </article>
+        <article class="card level-card">
+          <img src="images/advanced.svg" alt="" width="96" height="96" loading="lazy">
+          <h3>Advanced</h3>
+          <p>Tokens, embeddings, attention and the transformer: the ideas behind ChatGPT, Claude and other LLMs.</p>
+          <a href="lessons.html?level=advanced" class="button">Advanced Lessons</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>About the Course</h2>
+      <p>Artificial intelligence is changing how people work, study and communicate, but most explanations are either too shallow or full of math. Neural Path sits in the middle. Each lesson explains one idea in plain language, with short key points you can review later.</p>
+      <p>Work through the levels in order, mark lessons as complete to track your progress, and use the glossary whenever a new term appears.</p>
+      <p><a href="signup.html">Sign up</a> to be notified when new lessons are published.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

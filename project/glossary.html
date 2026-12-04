@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Glossary | Neural Path</title>
+  <meta name="description" content="A plain-language glossary of artificial intelligence terms such as token, embedding, transformer, neural network and gradient descent.">
+  <meta name="author" content="Lucas Perez Echeimberg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/glossary.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
+    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html" class="active" aria-current="page">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <h1>AI Glossary</h1>
+      <p>Short, plain-language definitions of the terms used in the lessons. Type in the box to find a term.</p>
+    </div>
+
+    <div class="search card">
+      <label for="term-search">Search the glossary</label>
+      <input type="search" id="term-search" name="term-search" placeholder="Example: token">
+    </div>
+
+    <p id="term-count" class="term-count" aria-live="polite"></p>
+
+    <dl id="glossary" class="glossary-list card"></dl>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
