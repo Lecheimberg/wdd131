@@ -16,31 +16,48 @@
 </head>
 <body>
   <header>
-    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
-    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
-    <nav id="site-nav" aria-label="Main navigation">
-      <ul>
+    <div class="header-inner">
+      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Neural Path home" width="44" height="44"></a>
+      <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="lessons.html">Lessons</a></li>
         <li><a href="glossary.html">Glossary</a></li>
         <li><a href="signup.html">Sign Up</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="card">
+    <section class="confirmation">
+      <p class="eyebrow">You are on the list</p>
       <h1 id="thanks-title">Thank you for signing up!</h1>
       <p id="thanks-message">You will receive an email when new lessons are published.</p>
       <p id="signup-count"></p>
-      <p><a href="lessons.html" class="button">Go to the Lessons</a></p>
+      <a href="lessons.html" class="button">Go to the lessons &rarr;</a>
     </section>
   </main>
 
   <footer>
-    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
-    <p id="lastModified"></p>
-    <p><a href="references.html">References</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" loading="lazy">
+        <p>Free lessons that explain artificial intelligence in plain language.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <div class="footer-meta">
+        <p>&copy;<span id="currentyear"></span> Neural Path</p>
+        <p>Lucas Perez Echeimberg &middot; Utah, USA</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

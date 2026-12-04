@@ -16,40 +16,57 @@
 </head>
 <body>
   <header>
-    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
-    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
-    <nav id="site-nav" aria-label="Main navigation">
-      <ul>
+    <div class="header-inner">
+      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Neural Path home" width="44" height="44"></a>
+      <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="lessons.html" class="active" aria-current="page">Lessons</a></li>
+        <li><a href="lessons.html" aria-current="page">Lessons</a></li>
         <li><a href="glossary.html">Glossary</a></li>
         <li><a href="signup.html">Sign Up</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
     <div class="page-intro">
+      <p class="eyebrow">Course</p>
       <h1>Lessons</h1>
-      <p>Nine short lessons in three levels. Pick a level, read each lesson, and mark it as complete. Your progress is saved in this browser.</p>
+      <p>Nine short lessons in three levels. Pick a level, read each lesson and mark it as complete. Your progress is saved in this browser.</p>
     </div>
 
     <div class="filters" role="group" aria-label="Filter lessons by level">
-      <button type="button" class="button filter-button" data-level="all">All Levels</button>
-      <button type="button" class="button filter-button" data-level="basics">Basics</button>
-      <button type="button" class="button filter-button" data-level="intermediate">Intermediate</button>
-      <button type="button" class="button filter-button" data-level="advanced">Advanced</button>
+      <button type="button" class="filter-button" data-level="all">All levels</button>
+      <button type="button" class="filter-button" data-level="basics">Basics</button>
+      <button type="button" class="filter-button" data-level="intermediate">Intermediate</button>
+      <button type="button" class="filter-button" data-level="advanced">Advanced</button>
     </div>
 
     <p id="progress" class="progress" aria-live="polite"></p>
 
-    <div id="lessons" class="grid"></div>
+    <div id="lessons" class="lesson-grid"></div>
   </main>
 
   <footer>
-    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
-    <p id="lastModified"></p>
-    <p><a href="references.html">References</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" loading="lazy">
+        <p>Free lessons that explain artificial intelligence in plain language.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <div class="footer-meta">
+        <p>&copy;<span id="currentyear"></span> Neural Path</p>
+        <p>Lucas Perez Echeimberg &middot; Utah, USA</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

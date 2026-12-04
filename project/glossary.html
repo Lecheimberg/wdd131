@@ -16,38 +16,55 @@
 </head>
 <body>
   <header>
-    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
-    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
-    <nav id="site-nav" aria-label="Main navigation">
-      <ul>
+    <div class="header-inner">
+      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Neural Path home" width="44" height="44"></a>
+      <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="lessons.html">Lessons</a></li>
-        <li><a href="glossary.html" class="active" aria-current="page">Glossary</a></li>
+        <li><a href="glossary.html" aria-current="page">Glossary</a></li>
         <li><a href="signup.html">Sign Up</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
     <div class="page-intro">
+      <p class="eyebrow">Reference</p>
       <h1>AI Glossary</h1>
       <p>Short, plain-language definitions of the terms used in the lessons. Type in the box to find a term.</p>
     </div>
 
-    <div class="search card">
+    <div class="search">
       <label for="term-search">Search the glossary</label>
       <input type="search" id="term-search" name="term-search" placeholder="Example: token">
     </div>
 
     <p id="term-count" class="term-count" aria-live="polite"></p>
 
-    <dl id="glossary" class="glossary-list card"></dl>
+    <dl id="glossary" class="glossary-list"></dl>
   </main>
 
   <footer>
-    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
-    <p id="lastModified"></p>
-    <p><a href="references.html">References</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" loading="lazy">
+        <p>Free lessons that explain artificial intelligence in plain language.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <div class="footer-meta">
+        <p>&copy;<span id="currentyear"></span> Neural Path</p>
+        <p>Lucas Perez Echeimberg &middot; Utah, USA</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

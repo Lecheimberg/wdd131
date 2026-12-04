@@ -16,69 +16,97 @@
 </head>
 <body>
   <header>
-    <a href="index.html" class="brand"><img src="images/logo.svg" alt="" width="48" height="48">Neural Path</a>
-    <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
-    <nav id="site-nav" aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+    <div class="header-inner">
+      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Neural Path home" width="44" height="44"></a>
+      <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="lessons.html">Lessons</a></li>
         <li><a href="glossary.html">Glossary</a></li>
         <li><a href="signup.html">Sign Up</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <div class="hero">
+    <section class="hero">
       <picture>
         <source srcset="images/hero-large.webp" media="(min-width: 640px)">
         <img src="images/hero-small.webp" alt="Glowing blue network of connected points and lines on a dark background" width="640" height="400" fetchpriority="high">
       </picture>
       <div class="hero-text">
-        <h1>Learn AI, step by step</h1>
-        <p>A free course that takes you from &ldquo;What is AI?&rdquo; to how today's large language models actually work.</p>
-        <a href="lessons.html" class="button">Start Learning</a>
-      </div>
-    </div>
-
-    <p id="welcome" class="welcome" aria-live="polite"></p>
-
-    <section>
-      <h2>Choose Your Level</h2>
-      <div class="grid">
-        <article class="card level-card">
-          <img src="images/basics.svg" alt="" width="96" height="96" loading="lazy">
-          <h3>Basics</h3>
-          <p>What AI is, how machines learn from data, and the main types of machine learning. No math or coding needed.</p>
-          <a href="lessons.html?level=basics" class="button">Basics Lessons</a>
-        </article>
-        <article class="card level-card">
-          <img src="images/intermediate.svg" alt="" width="96" height="96" loading="lazy">
-          <h3>Intermediate</h3>
-          <p>How neural networks are built from neurons, layers and weights, and how they improve during training.</p>
-          <a href="lessons.html?level=intermediate" class="button">Intermediate Lessons</a>
-        </article>
-        <article class="card level-card">
-          <img src="images/advanced.svg" alt="" width="96" height="96" loading="lazy">
-          <h3>Advanced</h3>
-          <p>Tokens, embeddings, attention and the transformer: the ideas behind ChatGPT, Claude and other LLMs.</p>
-          <a href="lessons.html?level=advanced" class="button">Advanced Lessons</a>
-        </article>
+        <p class="eyebrow">Free AI course</p>
+        <h1>Understand the technology everyone is talking about.</h1>
+        <p class="lead">Nine short lessons take you from &ldquo;What is AI?&rdquo; to how today&rsquo;s large language models are built and trained.</p>
+        <a href="lessons.html" class="button">Start learning &rarr;</a>
       </div>
     </section>
 
-    <section class="card">
-      <h2>About the Course</h2>
-      <p>Artificial intelligence is changing how people work, study and communicate, but most explanations are either too shallow or full of math. Neural Path sits in the middle. Each lesson explains one idea in plain language, with short key points you can review later.</p>
-      <p>Work through the levels in order, mark lessons as complete to track your progress, and use the glossary whenever a new term appears.</p>
-      <p><a href="signup.html">Sign up</a> to be notified when new lessons are published.</p>
+    <p id="welcome" class="welcome" aria-live="polite"></p>
+
+    <section class="levels">
+      <div class="section-head">
+        <p class="eyebrow">The path</p>
+        <h2>Three levels, one clear order</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <img src="images/basics.svg" alt="" width="56" height="56" loading="lazy">
+          <span class="step-number">01</span>
+          <h3>Basics</h3>
+          <p>What AI is, how machines learn from data, and the main types of machine learning. No math or coding needed.</p>
+          <a href="lessons.html?level=basics" class="text-link">Basics lessons &rarr;</a>
+        </li>
+        <li class="step">
+          <img src="images/intermediate.svg" alt="" width="56" height="56" loading="lazy">
+          <span class="step-number">02</span>
+          <h3>Intermediate</h3>
+          <p>How neural networks are built from neurons, layers and weights, and how they improve during training.</p>
+          <a href="lessons.html?level=intermediate" class="text-link">Intermediate lessons &rarr;</a>
+        </li>
+        <li class="step">
+          <img src="images/advanced.svg" alt="" width="56" height="56" loading="lazy">
+          <span class="step-number">03</span>
+          <h3>Advanced</h3>
+          <p>Tokens, embeddings, attention and the transformer: the ideas behind ChatGPT, Claude and other LLMs.</p>
+          <a href="lessons.html?level=advanced" class="text-link">Advanced lessons &rarr;</a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="about">
+      <div class="section-head">
+        <p class="eyebrow">About the course</p>
+        <h2>Not too shallow. Not full of math.</h2>
+      </div>
+      <div class="about-text">
+        <p>Artificial intelligence is changing how people work, study and communicate, but most explanations are either too simple to be useful or written for engineers. Neural Path sits in the middle. Each lesson explains one idea in plain language, with short key points you can review later.</p>
+        <p>Work through the levels in order, mark lessons as complete to track your progress, and use the glossary whenever a new term appears.</p>
+        <a href="signup.html" class="button button-outline">Get new lessons by email</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy;<span id="currentyear"></span> Neural Path | Lucas Perez Echeimberg | Utah, USA</p>
-    <p id="lastModified"></p>
-    <p><a href="references.html">References</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" loading="lazy">
+        <p>Free lessons that explain artificial intelligence in plain language.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <div class="footer-meta">
+        <p>&copy;<span id="currentyear"></span> Neural Path</p>
+        <p>Lucas Perez Echeimberg &middot; Utah, USA</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
