@@ -145,11 +145,11 @@ function updateProgress() {
 function createLessonCard(lesson) {
   const isDone = completed.includes(lesson.id);
   const card = document.createElement("article");
-  card.className = `card lesson-card${isDone ? ` done` : ``}`;
+  card.className = `lesson-card${isDone ? ` done` : ``}`;
 
   card.innerHTML = `
     <div class="lesson-meta">
-      <span class="badge">${levelNames[lesson.level]}</span>
+      <span>${levelNames[lesson.level]}</span>
       <span>${lesson.minutes} min read</span>
     </div>
     <h3>${lesson.title}</h3>
@@ -157,8 +157,8 @@ function createLessonCard(lesson) {
     <ul>
       ${lesson.points.map((point) => `<li>${point}</li>`).join("")}
     </ul>
-    <button type="button" class="button" aria-pressed="${isDone}">
-      ${isDone ? `Completed ✓` : `Mark as Complete`}
+    <button type="button" class="lesson-toggle" aria-pressed="${isDone}">
+      ${isDone ? `Completed ✓` : `Mark as complete`}
     </button>`;
 
   card.querySelector("button").addEventListener("click", () => toggleComplete(lesson.id));
@@ -174,7 +174,6 @@ function displayLessons(level) {
 
   filterButtons.forEach((button) => {
     const isSelected = button.dataset.level === level;
-    button.classList.toggle("selected", isSelected);
     button.setAttribute("aria-pressed", `${isSelected}`);
   });
 
