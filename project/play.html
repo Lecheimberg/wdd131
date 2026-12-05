@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Playground | Neural Path</title>
+  <meta name="description" content="Interactive AI experiments: build an artificial neuron, see text split into tokens, try gradient descent and guess the next word like a language model.">
+  <meta name="author" content="Lucas Perez Echeimberg">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/play.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Neural Path home" width="44" height="44"></a>
+      <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="play.html" aria-current="page">Playground</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <p class="eyebrow">Learn by doing</p>
+      <h1>Playground</h1>
+      <p>Four small experiments that turn the ideas from the lessons into something you can touch. Nothing here needs math beyond moving a slider.</p>
+    </div>
+
+    <section class="tool" id="neuron">
+      <div class="tool-head">
+        <span class="tool-number">01</span>
+        <div>
+          <h2>Build a neuron</h2>
+          <p>Change the inputs, weights and bias and watch the output of a single artificial neuron. <a href="lesson.html?id=neurons-and-layers">Related lesson</a></p>
+        </div>
+      </div>
+      <div class="tool-body neuron-grid">
+        <div class="sliders">
+          <label for="x1">Input x1 <output id="x1-value">1.0</output></label>
+          <input type="range" id="x1" min="0" max="1" step="0.1" value="1">
+          <label for="x2">Input x2 <output id="x2-value">0.0</output></label>
+          <input type="range" id="x2" min="0" max="1" step="0.1" value="0">
+          <label for="w1">Weight w1 <output id="w1-value">1.0</output></label>
+          <input type="range" id="w1" min="-5" max="5" step="0.5" value="1">
+          <label for="w2">Weight w2 <output id="w2-value">1.0</output></label>
+          <input type="range" id="w2" min="-5" max="5" step="0.5" value="1">
+          <label for="bias">Bias <output id="bias-value">0.0</output></label>
+          <input type="range" id="bias" min="-8" max="8" step="0.5" value="0">
+        </div>
+        <div class="neuron-result">
+          <p class="small-label">Weighted sum</p>
+          <p id="neuron-sum" class="mono"></p>
+          <p class="small-label">Output after sigmoid</p>
+          <p id="neuron-output" class="big-number"></p>
+          <div class="meter"><div id="neuron-bar" class="meter-fill"></div></div>
+          <p id="neuron-status" class="neuron-status"></p>
+        </div>
+      </div>
+      <div class="challenge">
+        <h3>Challenge: make an AND gate</h3>
+        <p>An AND gate fires only when both inputs are 1. Adjust the weights and bias, then test your neuron on all four input combinations.</p>
+        <button type="button" class="button" id="and-check">Test my neuron</button>
+        <div id="and-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="tool" id="tokens">
+      <div class="tool-head">
+        <span class="tool-number">02</span>
+        <div>
+          <h2>See text as tokens</h2>
+          <p>Type a sentence to see how a language model might split it into tokens. This is a simplified tokenizer for learning; real models use larger vocabularies. <a href="lesson.html?id=tokens-and-embeddings">Related lesson</a></p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <label for="token-input" class="small-label">Your text</label>
+        <textarea id="token-input" rows="3">Transformers understand unbelievably long sentences, don't they?</textarea>
+        <div id="token-chips" class="chips"></div>
+        <p id="token-stats" class="tool-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="tool" id="descent">
+      <div class="tool-head">
+        <span class="tool-number">03</span>
+        <div>
+          <h2>Roll down the loss curve</h2>
+          <p>Gradient descent moves a weight downhill to reduce the loss. Pick a learning rate and take steps until the ball reaches the bottom. Can you do it in the fewest steps? <a href="lesson.html?id=training-a-network">Related lesson</a></p>
+        </div>
+      </div>
+      <div class="tool-body">
+        <svg id="loss-curve" viewBox="0 0 600 230" role="img" aria-label="A U-shaped loss curve with a ball showing the current weight">
+          <line x1="30" y1="210" x2="580" y2="210" class="axis"/>
+          <line x1="30" y1="10" x2="30" y2="210" class="axis"/>
+          <text x="560" y="226" class="axis-label">weight</text>
+          <text x="36" y="20" class="axis-label">loss</text>
+          <polyline id="curve" points=""/>
+          <circle id="ball" r="9" cx="64" cy="80"/>
+        </svg>
+        <div class="controls">
+          <label for="learning-rate">Learning rate</label>
+          <select id="learning-rate">
+            <option value="0.05">0.05 (careful)</option>
+            <option value="0.2" selected>0.2 (balanced)</option>
+            <option value="0.5">0.5 (bold)</option>
+            <option value="1.05">1.05 (too big)</option>
+          </select>
+          <button type="button" class="button" id="step-button">Take a step</button>
+          <button type="button" class="filter-button" id="reset-button">Reset</button>
+        </div>
+        <p id="descent-info" class="tool-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="tool" id="next-word">
+      <div class="tool-head">
+        <span class="tool-number">04</span>
+        <div>
+          <h2>Think like a language model</h2>
+          <p>A language model writes by choosing the most likely next word, over and over. Pick the word you think a model would choose. The percentages are illustrative examples. <a href="lesson.html?id=how-llms-are-trained">Related lesson</a></p>
+        </div>
+      </div>
+      <div class="tool-body" id="word-game"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" loading="lazy">
+        <p>Free lessons that explain artificial intelligence in plain language.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="play.html">Playground</a></li>
+        <li><a href="certificate.html">Certificate</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <div class="footer-meta">
+        <p>&copy;<span id="currentyear"></span> Neural Path</p>
+        <p>Lucas Perez Echeimberg &middot; Utah, USA</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
