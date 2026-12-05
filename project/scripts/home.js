@@ -3,14 +3,17 @@
 function showWelcome() {
   const welcome = document.querySelector("#welcome");
   const learnerName = localStorage.getItem("np-learner-name");
-  const completed = JSON.parse(localStorage.getItem("np-completed")) || [];
+  const done = getCompleted().length;
+  const total = lessons.length;
 
-  if (learnerName && completed.length > 0) {
-    welcome.textContent = `Welcome back, ${learnerName}! You have completed ${completed.length} of 9 lessons. Keep going!`;
+  if (done === total) {
+    welcome.innerHTML = `${learnerName ? `Great work, ${learnerName}! ` : ``}You finished the whole course. <a href="certificate.html">View your certificate</a>.`;
+  } else if (learnerName && done > 0) {
+    welcome.textContent = `Welcome back, ${learnerName}! You have completed ${done} of ${total} lessons. Keep going!`;
   } else if (learnerName) {
     welcome.textContent = `Welcome back, ${learnerName}! Ready for your first lesson?`;
-  } else if (completed.length > 0) {
-    welcome.textContent = `Welcome back! You have completed ${completed.length} of 9 lessons.`;
+  } else if (done > 0) {
+    welcome.textContent = `Welcome back! You have completed ${done} of ${total} lessons.`;
   }
 }
 
